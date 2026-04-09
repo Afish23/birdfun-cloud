@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="birdfun-cloud-admin" />
+        <module name="birdfun-cloud-base" />
+        <module name="birdfun-cloud-common" />
+        <module name="birdfun-cloud-resource" />
+        <module name="birdfun-cloud-web" />
+        <module name="birdfun-cloud-interact" />
+        <module name="birdfun-cloud-gateway" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="birdfun-cloud-admin" options="-parameters" />
+      <module name="birdfun-cloud-base" options="-parameters" />
+      <module name="birdfun-cloud-common" options="-parameters" />
+      <module name="birdfun-cloud-gateway" options="-parameters" />
+      <module name="birdfun-cloud-interact" options="-parameters" />
+      <module name="birdfun-cloud-resource" options="-parameters" />
+      <module name="birdfun-cloud-web" options="-parameters" />
+    </option>
+  </component>
+</project>

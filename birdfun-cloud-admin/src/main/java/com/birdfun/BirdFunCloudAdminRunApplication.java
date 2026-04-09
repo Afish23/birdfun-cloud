@@ -1,0 +1,19 @@
+package com.birdfun;
+
+import org.mybatis.spring.annotation.MapperScan;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
+
+/**
+ * @author Afish
+ * @date 2025/5/2 10:38
+ */
+@SpringBootApplication(scanBasePackages = {"com.birdfun"})
+@MapperScan(basePackages = {"com.birdfun.mappers"})
+@EnableFeignClients
+public class BirdFunCloudAdminRunApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(BirdFunCloudAdminRunApplication.class, args);
+    }
+}
